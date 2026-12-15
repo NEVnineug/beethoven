@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jk-beethoven.com.ua/sitemap.xml
