@@ -93,6 +93,7 @@ export function apartmentPage(a) {
 ${pageHero({
     crumbs: [{ href: 'apartments/', label: 'Квартири' }, { href: `apartments/${a.slug}/`, label: a.title }],
     title,
+    mod: 'compact',
     lead: `${a.title} · Будинок №${a.house} · ${a.floor} поверх`,
     extra: `<div class="page-hero__meta">${a.discount ? `<span class="tag tag--sale">−${a.discount}% при 100% оплаті</span>` : ''}<span class="tag tag--line">У продажу</span></div>`,
   })}

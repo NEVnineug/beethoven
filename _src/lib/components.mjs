@@ -308,7 +308,7 @@ export function breadcrumbs(items) {
 <script type="application/ld+json">${JSON.stringify(ld)}</script>`;
 }
 
-export function pageHero({ crumbs, title, script, lead, image, extra = '' }) {
+export function pageHero({ crumbs, title, script, lead, image, extra = '', mod = '' }) {
   if (image) {
     return `<section class="page-hero page-hero--image">
   <div class="page-hero__media">${img(image, { alt: '', eager: true, sizes: '100vw' })}</div>
@@ -320,7 +320,7 @@ export function pageHero({ crumbs, title, script, lead, image, extra = '' }) {
   </div>
 </section>`;
   }
-  return `<section class="page-hero">
+  return `<section class="page-hero${mod ? ` page-hero--${mod}` : ''}">
   <div class="container page-hero__inner">
     ${breadcrumbs(crumbs)}
     <h1>${script ? `<span class="script">${script}</span>` : ''}${title}</h1>
